@@ -93,7 +93,7 @@ function App() {
   }, [filteredData]);
 
   return (
-    <div className="min-h-full">
+    <main className="min-h-full">
       <header className="bg-white text-black py-4 shadow-(--shadow) px-6 max-w-7xl mx-auto">
         <h2>Transaction Analytics Dashboard</h2>
       </header>
@@ -153,7 +153,7 @@ function App() {
           <Table filteredData={filteredData} />
         </div>
       </div>
-    </div>
+    </main>
   );
 }
 
